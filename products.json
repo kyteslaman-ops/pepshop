@@ -1,0 +1,42 @@
+[
+  {
+    "id": "psq-001",
+    "slug": "peptide-a-5mg",
+    "name": "Peptide A \u2014 5 mg (Research Use Only)",
+    "price": 129,
+    "currency": "USD",
+    "description": "Lyophilized peptide, 5 mg. Research Use Only. Not for human consumption.",
+    "image": "/placeholder.png",
+    "tags": [
+      "research",
+      "vial",
+      "5mg"
+    ]
+  },
+  {
+    "id": "psq-002",
+    "slug": "peptide-b-10mg",
+    "name": "Peptide B \u2014 10 mg (Research Use Only)",
+    "price": 189,
+    "currency": "USD",
+    "description": "Lyophilized peptide, 10 mg. Research Use Only.",
+    "image": "/placeholder.png",
+    "tags": [
+      "research",
+      "vial",
+      "10mg"
+    ]
+  },
+  {
+    "id": "psq-003",
+    "slug": "bacteriostatic-water-30ml",
+    "name": "Bacteriostatic Water \u2014 30 mL",
+    "price": 19,
+    "currency": "USD",
+    "description": "USP grade bacteriostatic water, 30 mL. For laboratory use only.",
+    "image": "/placeholder.png",
+    "tags": [
+      "accessory"
+    ]
+  }
+]
